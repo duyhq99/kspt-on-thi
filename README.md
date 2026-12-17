@@ -1,6 +1,6 @@
 # Ôn thi KSPT
 
-Web ôn tập trắc nghiệm sát hạch Kỹ sư Phương thức HTĐ phân phối: hơn 350 câu (trọng tâm TT 05, TT 06 và TT 46/2025), mỗi câu có giải thích và căn cứ điều khoản, thi thử 40 câu trong 60 phút, tra cứu, tóm tắt kiến thức và theo dõi tiến độ.
+Web ôn tập trắc nghiệm sát hạch Kỹ sư Phương thức HTĐ phân phối: hơn 700 câu (trọng tâm TT 05, TT 06 và TT 46/2025, bổ sung câu từ ngân hàng thi thử SSO), có giải thích, lộ trình ôn cho người mới, gợi ý phần tự luận và vấn đáp, thi thử 40 câu trong 60 phút, tra cứu, tóm tắt kiến thức và theo dõi tiến độ.
 
 **Mở web:** https://duyhq99.github.io/kspt-on-thi/
 
